@@ -1,38 +1,71 @@
-.App {
-  text-align: center;
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Container Halaman */
+.home-container {
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  position: relative;
+  text-align: center;
 }
 
-.App-link {
-  color: #61dafb;
+/* ANIMASI */
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(50px); }
+  100% { opacity: 1; transform: translateY(0); }
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+/* Judul Game */
+.game-title {
+  width: 1200px;
+  height: auto;
+  animation: fadeUp 1.5s ease-out forwards;
+  z-index: 5;
+}
+
+.play-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  position: absolute;
+  top: -6%;              /* 🔥 NAIK KE ATAS — ubah angka ini kalau mau */
+  left: 50%;
+  transform: translateX(-50%);
+
+  z-index: 10;
+  transition: transform 0.3s ease;
+}
+
+.play-button img {
+  width: 1200px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.play-button:hover img {
+  transform: scale(1.05);
+  animation: pulse 1s infinite;
+}
+
+/* Click effect */
+.play-button:active img {
+  transform: scale(0.9);
+  animation: none;
 }

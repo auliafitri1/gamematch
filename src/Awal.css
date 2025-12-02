@@ -1,0 +1,264 @@
+.awal-container {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* biar gambar bisa diatur dari atas */
+  padding-top: 80px; /* jarak dari atas layar */
+}
+
+/* 🌊 Gambar background */
+.awal-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* agar background proporsional */
+  z-index: 1;
+}
+
+.awal-image {
+  width: 990px;
+  height: auto;
+  z-index: 2;
+  position: relative;
+  animation: float 3s ease-in-out infinite;
+  cursor: pointer; /* <--- tambahkan ini */
+  margin-top: -85px; /* 🔼 geser ke atas, ubah nilainya sesuai keinginan */
+}
+
+
+/* 🌟 Animasi lembut naik-turun */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ✨ Teks di tengah bawah gambar (opsional) */
+.awal-title {
+  font-size: 40px;
+  color: white;
+  margin-top: 40px;
+  z-index: 3;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* 🌈 Efek teks muncul pelan */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.awal-level {
+  position: absolute; /* biar bisa diatur dari tepi layar */
+  top: 50%;           /* geser ke bawah — ubah angka ini kalau masih kurang */
+  left: 50%;          /* geser ke kanan biar ke tengah */
+  transform: translate(-50%, -50%); /* pastikan tetap di tengah */
+  z-index: 3;
+  width: 1300px;       /* sesuaikan ukuran, bisa ubah jadi 1000px kalau mau lebih besar */
+  height: auto;
+  animation: floatRotate 5s ease-in-out infinite;
+  cursor: pointer;
+}
+
+
+/* ✨ Papan utama: efek berputar lembut naik-turun */
+.awal-a {
+  width: 1295px;
+  height: auto;
+  z-index: 2;
+  position: relative; 
+  animation: floatTilt 5s ease-in-out infinite;
+  cursor: pointer;
+  margin-top: -35px;
+}
+
+/* 🌊 Efek melayang sambil berputar kecil */
+@keyframes floatRotate {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(5px) rotate(2deg);
+  }
+  75% {
+    transform: translateY(-5px) rotate(-1deg);
+  }
+}
+
+/* 🌟 Efek lebih lembut untuk papan */
+@keyframes floatTilt {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg) scale(1.02);
+  }
+}
+
+.awal-mudah {
+  width: 1295px;
+  height: auto;
+  z-index: 2;
+  position: relative;
+  animation: floatTilt 4s ease-in-out infinite;
+  cursor: pointer;
+  margin-top: -35px;
+  transition: transform 0.3s ease;
+}
+
+/* Animasi muncul dari atas ke tengah */
+@keyframes dropToCenter {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(50%);
+    opacity: 1;
+  }
+}
+
+.awal-mudah.drop-center {
+  position: absolute; /* pastikan bisa bergerak relatif ke layar */
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%); /* center horizontal */
+  animation: dropToCenter 1s ease-out forwards;
+}
+.a{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1000px;
+  height: auto;
+  z-index: 2;
+  cursor: pointer;
+
+  /* animasi */
+  animation: dropToCenter 1s ease-out forwards, floatRotate 5s ease-in-out infinite;
+}
+
+/* ✨ Animasi muncul dari atas ke tengah */
+@keyframes dropToCenter {
+  0% {
+    transform: translate(-50%, -150%);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-50%, -50%);
+    opacity: 1;
+  }
+}
+
+/* 🌊 Efek melayang lembut */
+@keyframes floatRotate {
+  0%, 100% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  50% {
+    transform: translate(-50%, -55%) rotate(2deg);
+  }
+}
+
+.sedang{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1000px;
+  height: auto;
+  z-index: 2;
+  cursor: pointer;
+
+  /* animasi */
+  animation: dropToCenter 1s ease-out forwards, floatRotate 5s ease-in-out infinite;
+}
+
+/* ✨ Animasi muncul dari atas ke tengah */
+@keyframes dropToCenter {
+  0% {
+    transform: translate(-50%, -150%);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-50%, -50%);
+    opacity: 1;
+  }
+}
+
+/* 🌊 Efek melayang lembut */
+@keyframes floatRotate {
+  0%, 100% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  50% {
+    transform: translate(-50%, -55%) rotate(2deg);
+  }
+}
+
+/* ================================ */
+/* 🟦 MENU TEKS TUJUAN (TAMBAH/KURANG/KALI/BAGI) */
+/* ================================ */
+
+.menu-text-container {
+  position: absolute;
+  top: 55%; 
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  text-align: center;
+}
+
+.menu-title {
+  font-size: 80px;
+  color: white;
+  margin-bottom: 60px;
+  font-weight: bold;
+  text-shadow: 3px 3px 15px rgba(0,0,0,0.7);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px 120px;
+}
+
+.menu-item {
+  font-size: 70px;
+  padding: 25px 50px;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.2s;
+  color: white;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.menu-item:active {
+  transform: scale(0.95);
+}
