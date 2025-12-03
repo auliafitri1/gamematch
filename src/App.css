@@ -1,3 +1,32 @@
+/* BIKIN GAMBAR FULL RESPONSIVE */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* BIKIN CONTAINER BISA NYESUAI LAYAR */
+.home-container, .awal-container {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+/* GAMBAR DI ATAS BACKGROUND IKUT SKALA */
+.awal-image, .game-title {
+  width: 80vw;      /* skala berdasarkan lebar layar */
+  max-width: 400px; /* biar di PC tidak terlalu gede */
+  margin: 0 auto;
+}
+
+.play-button img {
+  width: 40vw;
+  max-width: 200px;
+}
+
 body {
   margin: 0;
   padding: 0;
@@ -45,7 +74,7 @@ body {
 
   position: absolute;
   top: -6%;              /* 🔥 NAIK KE ATAS — ubah angka ini kalau mau */
-  left: 50%;
+  left: 55%;
   transform: translateX(-50%);
 
   z-index: 10;

@@ -6,7 +6,7 @@ function Tujuan() {
   const navigate = useNavigate();
 
   const handleClick = () => {
-    navigate("/awal"); // ganti sesuai route tujuanmu
+    navigate("/pro"); // ganti sesuai route tujuanmu
   };
 
   return (

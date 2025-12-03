@@ -54,7 +54,7 @@ import GameBagi_sulit3 from "./GameBagi_sulit3";
 
 // ⭐ ROUTE GAME OVER (UCAPAN TERIMA KASIH)
 import GameOver from "./GameOver";
-
+import Pro from "./Pro"; 
 function Main() {
   return (
     <Router>
@@ -115,6 +115,7 @@ function Main() {
 
         {/* ⭐ GAME OVER */}
         <Route path="/over" element={<GameOver />} />
+        <Route path="/pro" element={<Pro />} />
 
       </Routes>
     </Router>

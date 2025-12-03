@@ -1,0 +1,19 @@
+/* Semua halaman game akan ikut skala layar */
+.game-scale {
+  transform-origin: top left;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 768px) {
+  .game-scale {
+    transform: scale(0.75); /* skala otomatis untuk HP */
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .game-scale {
+    transform: scale(0.6); /* skala lebih kecil untuk HP kecil */
+  }
+}
